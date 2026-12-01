@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) | Simon Willison · Nov 29 |
-| AI research | [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062) | arXiv cs.AI · Nov 30 |
+| AI practice | [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) | Simon Willison · Nov 30 |
+| AI research | [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062) | arXiv cs.AI · Dec 1 |
 | Systems | [\[$\] DNF4 and modularity slated to go away in Fedora 46](https://lwn.net/Articles/1108358/) | LWN.net · Nov 30 |
-| Architecture | [DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning](https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Nov 30 |
-| Edge & cloud | [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/) | AWS What's New · Nov 30 |
+| Architecture | [CNCF Accepts KubeRay as a Sandbox Project](https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Nov 30 |
+| Edge & cloud | [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) | Cloudflare Blog · Dec 1 |
 <!-- SIGNALS:END -->
 
 <details>
