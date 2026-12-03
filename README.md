@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) | Simon Willison · Dec 1 |
+| AI practice | [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) | Simon Willison · Dec 2 |
 | AI research | [Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics](https://arxiv.org/abs/2612.00004) | arXiv cs.AI · Dec 2 |
-| Systems | [Security updates for Wednesday](https://lwn.net/Articles/1111100/) | LWN.net · Dec 2 |
-| Architecture | [Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing](https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 2 |
-| Edge & cloud | [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare/) | Cloudflare Blog · Dec 2 |
+| Systems | [\[$\] LWN.net Weekly Edition for December 3, 2026](https://lwn.net/Articles/1108400/) | LWN.net · Dec 3 |
+| Architecture | [AWS Context Goes Generally Available With Free Shared Graphs for Business Agents](https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 2 |
+| Edge & cloud | [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) | AWS What's New · Dec 2 |
 <!-- SIGNALS:END -->
 
 <details>
