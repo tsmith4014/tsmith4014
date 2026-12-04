@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) | Simon Willison · Dec 3 |
-| AI research | [Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs](https://arxiv.org/abs/2612.02471) | arXiv cs.AI · Dec 3 |
-| Systems | [\[$\] Publii: a headless CMS for static web sites](https://lwn.net/Articles/1109473/) | LWN.net · Dec 3 |
-| Architecture | [DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines](https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 3 |
+| AI practice | [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) | Simon Willison · Dec 3 |
+| AI research | [Knowledge compression and reuse in AI and human contributions to mathematics](https://arxiv.org/abs/2612.04372) | arXiv cs.AI · Dec 4 |
+| Systems | [NixOS 26.11 released](https://lwn.net/Articles/1111447/) | LWN.net · Dec 3 |
+| Architecture | [Devframe: a Framework-Neutral Foundation for Pluggable DevTools](https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 3 |
 | Edge & cloud | [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) | Cloudflare Blog · Dec 3 |
 <!-- SIGNALS:END -->
 
