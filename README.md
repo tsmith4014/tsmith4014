@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) | Simon Willison · Dec 4 |
-| AI research | [Knowledge compression and reuse in AI and human contributions to mathematics](https://arxiv.org/abs/2612.04372) | arXiv cs.AI · Dec 4 |
+| AI practice | [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) | Simon Willison · Dec 5 |
+| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [\[$\] A step toward scatterlist removal](https://lwn.net/Articles/1111121/) | LWN.net · Dec 4 |
-| Architecture | [Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers](https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 4 |
-| Edge & cloud | [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) | Cloudflare Blog · Dec 3 |
+| Architecture | [Google Open-Sources ABFS to Accelerate Development in Large Git Repositories](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 5 |
+| Edge & cloud | [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) | AWS What's New · Dec 4 |
 <!-- SIGNALS:END -->
 
 <details>
