@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) | Simon Willison · Dec 5 |
+| AI practice | [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) | Simon Willison · Dec 5 |
 | AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [\[$\] A step toward scatterlist removal](https://lwn.net/Articles/1111121/) | LWN.net · Dec 4 |
-| Architecture | [Google Open-Sources ABFS to Accelerate Development in Large Git Repositories](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 5 |
+| Architecture | [Fragments: December 5](https://martinfowler.com/fragments/2026-12-05.html) | Martin Fowler · Dec 5 |
 | Edge & cloud | [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) | AWS What's New · Dec 4 |
 <!-- SIGNALS:END -->
 
