@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) | Simon Willison · Dec 5 |
+| AI practice | [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/) | Simon Willison · Dec 5 |
 | AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [\[$\] A step toward scatterlist removal](https://lwn.net/Articles/1111121/) | LWN.net · Dec 4 |
-| Architecture | [Fragments: December 5](https://martinfowler.com/fragments/2026-12-05.html) | Martin Fowler · Dec 5 |
+| Architecture | [Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local](https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 6 |
 | Edge & cloud | [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) | AWS What's New · Dec 4 |
 <!-- SIGNALS:END -->
 
