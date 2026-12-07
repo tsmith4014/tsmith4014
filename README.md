@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) | Simon Willison · Dec 6 |
-| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
-| Systems | [Five more stable kernel updates](https://lwn.net/Articles/1111654/) | LWN.net · Dec 6 |
-| Architecture | [AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 6 |
+| AI practice | [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) | Simon Willison · Dec 7 |
+| AI research | [Why Personalized LLM Agents Fail at Implicit Preference Updates](https://arxiv.org/abs/2612.06323) | arXiv cs.AI · Dec 7 |
+| Systems | [Security updates for Monday](https://lwn.net/Articles/1112004/) | LWN.net · Dec 7 |
+| Architecture | [Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes](https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 7 |
 | Edge & cloud | [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) | AWS What's New · Dec 4 |
 <!-- SIGNALS:END -->
 
