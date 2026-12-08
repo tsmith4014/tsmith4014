@@ -125,9 +125,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 | Track | Fresh signal | Source |
 |---|---|---|
 | AI practice | [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) | Simon Willison · Dec 7 |
-| AI research | [Why Personalized LLM Agents Fail at Implicit Preference Updates](https://arxiv.org/abs/2612.06323) | arXiv cs.AI · Dec 8 |
-| Systems | [\[$\] A native API for Linux configuration: varlink + systemd](https://lwn.net/Articles/1107815/) | LWN.net · Dec 7 |
-| Architecture | [Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes](https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 7 |
+| AI research | [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011) | arXiv cs.AI · Dec 8 |
+| Systems | [\[$\] Debian APT may obsolete some repository configurations in 2027](https://lwn.net/Articles/1108845/) | LWN.net · Dec 8 |
+| Architecture | [Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model](https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 8 |
 | Edge & cloud | [Amazon MSK Express brokers now support Apache Kafka DeleteRecords API](https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/) | AWS What's New · Dec 7 |
 <!-- SIGNALS:END -->
 
