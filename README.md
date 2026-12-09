@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) | Simon Willison · Dec 8 |
-| AI research | [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011) | arXiv cs.AI · Dec 8 |
-| Systems | [Firefox 162.0 released](https://lwn.net/Articles/1112323/) | LWN.net · Dec 8 |
-| Architecture | [Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text](https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 8 |
-| Edge & cloud | [Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/) | AWS What's New · Dec 8 |
+| AI practice | [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) | Simon Willison · Dec 9 |
+| AI research | [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759) | arXiv cs.AI · Dec 9 |
+| Systems | [\[$\] More debate around the hierarchical bandwidth server](https://lwn.net/Articles/1110599/) | LWN.net · Dec 9 |
+| Architecture | [Hugging Face Introduces Container Repos to Host OCI Images Alongside Models](https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 9 |
+| Edge & cloud | [Bringing consent-aware real user monitoring to Cloudflare Zaraz](https://blog.cloudflare.com/consent-aware-rum-zaraz/) | Cloudflare Blog · Dec 9 |
 <!-- SIGNALS:END -->
 
 <details>
