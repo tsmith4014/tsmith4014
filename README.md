@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) | Simon Willison · Dec 7 |
+| AI practice | [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) | Simon Willison · Dec 8 |
 | AI research | [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011) | arXiv cs.AI · Dec 8 |
-| Systems | [\[$\] Debian APT may obsolete some repository configurations in 2027](https://lwn.net/Articles/1108845/) | LWN.net · Dec 8 |
-| Architecture | [Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model](https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 8 |
-| Edge & cloud | [Amazon MSK Express brokers now support Apache Kafka DeleteRecords API](https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/) | AWS What's New · Dec 7 |
+| Systems | [Firefox 162.0 released](https://lwn.net/Articles/1112323/) | LWN.net · Dec 8 |
+| Architecture | [Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text](https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 8 |
+| Edge & cloud | [Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/) | AWS What's New · Dec 8 |
 <!-- SIGNALS:END -->
 
 <details>
