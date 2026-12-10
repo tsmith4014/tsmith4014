@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/) | Simon Willison · Dec 10 |
+| AI practice | [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) | Simon Willison · Dec 10 |
 | AI research | [A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation](https://arxiv.org/abs/2612.13797) | arXiv cs.AI · Dec 10 |
-| Systems | [\[$\] LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | LWN.net · Dec 10 |
-| Architecture | [Hugging Face Introduces Container Repos to Host OCI Images Alongside Models](https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 9 |
-| Edge & cloud | [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/) | Cloudflare Blog · Dec 9 |
+| Systems | [\[$\] Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/) | LWN.net · Dec 10 |
+| Architecture | [LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers](https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 10 |
+| Edge & cloud | [What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/) | Cloudflare Blog · Dec 10 |
 <!-- SIGNALS:END -->
 
 <details>
