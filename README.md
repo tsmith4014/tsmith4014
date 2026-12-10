@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) | Simon Willison · Dec 9 |
-| AI research | [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759) | arXiv cs.AI · Dec 9 |
-| Systems | [\[$\] More debate around the hierarchical bandwidth server](https://lwn.net/Articles/1110599/) | LWN.net · Dec 9 |
+| AI practice | [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/) | Simon Willison · Dec 10 |
+| AI research | [A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation](https://arxiv.org/abs/2612.13797) | arXiv cs.AI · Dec 10 |
+| Systems | [\[$\] LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | LWN.net · Dec 10 |
 | Architecture | [Hugging Face Introduces Container Repos to Host OCI Images Alongside Models](https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 9 |
-| Edge & cloud | [Bringing consent-aware real user monitoring to Cloudflare Zaraz](https://blog.cloudflare.com/consent-aware-rum-zaraz/) | Cloudflare Blog · Dec 9 |
+| Edge & cloud | [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/) | Cloudflare Blog · Dec 9 |
 <!-- SIGNALS:END -->
 
 <details>
