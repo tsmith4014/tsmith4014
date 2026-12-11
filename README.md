@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) | Simon Willison · Dec 10 |
+| AI practice | [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) | Simon Willison · Dec 11 |
 | AI research | [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Scr...](https://arxiv.org/abs/2612.15599) | arXiv cs.AI · Dec 11 |
-| Systems | [\[$\] Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/) | LWN.net · Dec 10 |
-| Architecture | [LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers](https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 10 |
-| Edge & cloud | [Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3) | AWS What's New · Dec 10 |
+| Systems | [Fedora Elections open until January 7](https://lwn.net/Articles/1113190/) | LWN.net · Dec 11 |
+| Architecture | [Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload](https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 11 |
+| Edge & cloud | [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/) | AWS What's New · Dec 11 |
 <!-- SIGNALS:END -->
 
 <details>
