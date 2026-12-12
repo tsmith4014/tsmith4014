@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) | Simon Willison · Dec 11 |
-| AI research | [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Scr...](https://arxiv.org/abs/2612.15599) | arXiv cs.AI · Dec 11 |
+| AI practice | [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) | Simon Willison · Dec 11 |
+| AI research | [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Scr...](https://arxiv.org/abs/2612.15599) | arXiv cs.AI · Dec 12 |
 | Systems | [Fedora Elections open until January 7](https://lwn.net/Articles/1113190/) | LWN.net · Dec 11 |
-| Architecture | [Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload](https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 11 |
-| Edge & cloud | [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/) | AWS What's New · Dec 11 |
+| Architecture | [AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation](https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 12 |
+| Edge & cloud | [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) | AWS What's New · Dec 11 |
 <!-- SIGNALS:END -->
 
 <details>
