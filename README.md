@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) | Simon Willison · Dec 12 |
-| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
-| Systems | [Fedora Elections open until January 7](https://lwn.net/Articles/1113190/) | LWN.net · Dec 11 |
-| Architecture | [DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales](https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 13 |
+| AI practice | [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) | Simon Willison · Dec 13 |
+| AI research | [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fer...](https://arxiv.org/abs/2612.17398) | arXiv cs.AI · Dec 14 |
+| Systems | [Kernel prepatch 7.4-rc7](https://lwn.net/Articles/1113256/) | LWN.net · Dec 13 |
+| Architecture | [DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales](https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 13 |
 | Edge & cloud | [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) | AWS What's New · Dec 11 |
 <!-- SIGNALS:END -->
 
