@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) | Simon Willison · Dec 13 |
 | AI research | [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fer...](https://arxiv.org/abs/2612.17398) | arXiv cs.AI · Dec 14 |
-| Systems | [Kernel prepatch 7.4-rc7](https://lwn.net/Articles/1113256/) | LWN.net · Dec 13 |
-| Architecture | [DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales](https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 13 |
-| Edge & cloud | [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) | AWS What's New · Dec 11 |
+| Systems | [\[$\] openSUSE governance referendum 2026](https://lwn.net/Articles/1112708/) | LWN.net · Dec 14 |
+| Architecture | [Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds](https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 14 |
+| Edge & cloud | [AWS announces general availability of Policy-Based Routing on AWS Transit Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/) | AWS What's New · Dec 14 |
 <!-- SIGNALS:END -->
 
 <details>
