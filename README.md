@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) | Simon Willison · Dec 13 |
-| AI research | [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fer...](https://arxiv.org/abs/2612.17398) | arXiv cs.AI · Dec 14 |
+| AI practice | [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) | Simon Willison · Dec 14 |
+| AI research | [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](https://arxiv.org/abs/2612.19048) | arXiv cs.AI · Dec 15 |
 | Systems | [\[$\] openSUSE governance referendum 2026](https://lwn.net/Articles/1112708/) | LWN.net · Dec 14 |
-| Architecture | [Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds](https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 14 |
-| Edge & cloud | [AWS announces general availability of Policy-Based Routing on AWS Transit Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/) | AWS What's New · Dec 14 |
+| Architecture | [AWS Previews Aurora PostgreSQL Integration with S3 Tables](https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 15 |
+| Edge & cloud | [Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scali...](https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/) | AWS What's New · Dec 14 |
 <!-- SIGNALS:END -->
 
 <details>
