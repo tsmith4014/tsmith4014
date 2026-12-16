@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) | Simon Willison · Dec 16 |
+| AI practice | [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) | Simon Willison · Dec 16 |
 | AI research | [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loo...](https://arxiv.org/abs/2612.22966) | arXiv cs.AI · Dec 16 |
-| Systems | [A Gentle Introduction to Xenomai (Sigma Star)](https://lwn.net/Articles/1114418/) | LWN.net · Dec 16 |
+| Systems | [\[$\] Late-bound argument defaults for Python](https://lwn.net/Articles/1112333/) | LWN.net · Dec 16 |
 | Architecture | [Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal](https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 16 |
-| Edge & cloud | [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/) | Cloudflare Blog · Dec 16 |
+| Edge & cloud | [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/) | AWS What's New · Dec 16 |
 <!-- SIGNALS:END -->
 
 <details>
