@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) | Simon Willison · Dec 14 |
+| AI practice | [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) | Simon Willison · Dec 15 |
 | AI research | [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](https://arxiv.org/abs/2612.19048) | arXiv cs.AI · Dec 15 |
-| Systems | [\[$\] openSUSE governance referendum 2026](https://lwn.net/Articles/1112708/) | LWN.net · Dec 14 |
-| Architecture | [AWS Previews Aurora PostgreSQL Integration with S3 Tables](https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 15 |
-| Edge & cloud | [Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scali...](https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/) | AWS What's New · Dec 14 |
+| Systems | [Kdenlive 26.12 released](https://lwn.net/Articles/1114207/) | LWN.net · Dec 15 |
+| Architecture | [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html) | Martin Fowler · Dec 15 |
+| Edge & cloud | [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) | AWS What's New · Dec 15 |
 <!-- SIGNALS:END -->
 
 <details>
