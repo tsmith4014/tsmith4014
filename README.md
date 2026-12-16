@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) | Simon Willison · Dec 15 |
-| AI research | [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](https://arxiv.org/abs/2612.19048) | arXiv cs.AI · Dec 15 |
+| AI practice | [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) | Simon Willison · Dec 16 |
+| AI research | [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loo...](https://arxiv.org/abs/2612.22966) | arXiv cs.AI · Dec 16 |
 | Systems | [Kdenlive 26.12 released](https://lwn.net/Articles/1114207/) | LWN.net · Dec 15 |
-| Architecture | [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html) | Martin Fowler · Dec 15 |
+| Architecture | [Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture](https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 16 |
 | Edge & cloud | [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) | AWS What's New · Dec 15 |
 <!-- SIGNALS:END -->
 
