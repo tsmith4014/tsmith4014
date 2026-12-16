@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) | Simon Willison · Dec 16 |
 | AI research | [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loo...](https://arxiv.org/abs/2612.22966) | arXiv cs.AI · Dec 16 |
-| Systems | [Kdenlive 26.12 released](https://lwn.net/Articles/1114207/) | LWN.net · Dec 15 |
-| Architecture | [Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture](https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 16 |
-| Edge & cloud | [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) | AWS What's New · Dec 15 |
+| Systems | [A Gentle Introduction to Xenomai (Sigma Star)](https://lwn.net/Articles/1114418/) | LWN.net · Dec 16 |
+| Architecture | [Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal](https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 16 |
+| Edge & cloud | [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/) | Cloudflare Blog · Dec 16 |
 <!-- SIGNALS:END -->
 
 <details>
