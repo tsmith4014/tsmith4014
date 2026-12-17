@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) | Simon Willison · Dec 16 |
-| AI research | [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loo...](https://arxiv.org/abs/2612.22966) | arXiv cs.AI · Dec 16 |
-| Systems | [\[$\] Late-bound argument defaults for Python](https://lwn.net/Articles/1112333/) | LWN.net · Dec 16 |
-| Architecture | [Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal](https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 16 |
-| Edge & cloud | [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/) | AWS What's New · Dec 16 |
+| AI practice | [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) | Simon Willison · Dec 16 |
+| AI research | [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) | arXiv cs.AI · Dec 17 |
+| Systems | [\[$\] LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) | LWN.net · Dec 17 |
+| Architecture | [Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection](https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 17 |
+| Edge & cloud | [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/) | AWS What's New · Dec 16 |
 <!-- SIGNALS:END -->
 
 <details>
