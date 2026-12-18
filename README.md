@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) | Simon Willison · Dec 16 |
-| AI research | [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152) | arXiv cs.AI · Dec 17 |
+| AI practice | [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/) | Simon Willison · Dec 18 |
+| AI research | [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigil...](https://arxiv.org/abs/2612.27260) | arXiv cs.AI · Dec 18 |
 | Systems | [Systemd v263 released](https://lwn.net/Articles/1114741/) | LWN.net · Dec 17 |
-| Architecture | [Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android](https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 17 |
-| Edge & cloud | [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/) | AWS What's New · Dec 17 |
+| Architecture | [Grafana Cloud Agent Observability Reaches GA](https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 18 |
+| Edge & cloud | [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/) | AWS What's New · Dec 17 |
 <!-- SIGNALS:END -->
 
 <details>
