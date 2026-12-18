@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/) | Simon Willison · Dec 18 |
 | AI research | [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigil...](https://arxiv.org/abs/2612.27260) | arXiv cs.AI · Dec 18 |
-| Systems | [Systemd v263 released](https://lwn.net/Articles/1114741/) | LWN.net · Dec 17 |
-| Architecture | [Grafana Cloud Agent Observability Reaches GA](https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 18 |
-| Edge & cloud | [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/) | AWS What's New · Dec 17 |
+| Systems | [Nocera: BlueZ news 2026](https://lwn.net/Articles/1115151/) | LWN.net · Dec 18 |
+| Architecture | [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 18 |
+| Edge & cloud | [Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/) | AWS What's New · Dec 18 |
 <!-- SIGNALS:END -->
 
 <details>
