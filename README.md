@@ -127,7 +127,7 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 | AI practice | [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) | Simon Willison · Dec 18 |
 | AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [Nocera: BlueZ news 2026](https://lwn.net/Articles/1115151/) | LWN.net · Dec 18 |
-| Architecture | [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 18 |
+| Architecture | [OpenAI at QCon AI NY 2026: How AI Reshapes Organizations](https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 19 |
 | Edge & cloud | [AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/) | AWS What's New · Dec 18 |
 <!-- SIGNALS:END -->
 
