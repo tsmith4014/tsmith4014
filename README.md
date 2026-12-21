@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) | Simon Willison · Dec 19 |
-| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
-| Systems | [Stable kernel for Sunday with one fix](https://lwn.net/Articles/1115194/) | LWN.net · Dec 20 |
-| Architecture | [Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs](https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 20 |
+| AI practice | [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) | Simon Willison · Dec 20 |
+| AI research | [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581) | arXiv cs.AI · Dec 21 |
+| Systems | [The 7.4 kernel has been released](https://lwn.net/Articles/1115143/) | LWN.net · Dec 20 |
+| Architecture | [AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability](https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 21 |
 | Edge & cloud | [AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/) | AWS What's New · Dec 18 |
 <!-- SIGNALS:END -->
 
