@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) | Simon Willison · Dec 21 |
-| AI research | [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581) | arXiv cs.AI · Dec 21 |
+| AI practice | [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) | Simon Willison · Dec 21 |
+| AI research | [AI-resistance of materials science: the ch\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364) | arXiv cs.AI · Dec 22 |
 | Systems | [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) | LWN.net · Dec 21 |
-| Architecture | [groundcover Launches Investigations for On-Call Engineers and AI Agents](https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 21 |
-| Edge & cloud | [Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/) | AWS What's New · Dec 21 |
+| Architecture | [Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apach...](https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 22 |
+| Edge & cloud | [Amazon VPC now supports custom rule limits for individual security groups](https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/) | AWS What's New · Dec 21 |
 <!-- SIGNALS:END -->
 
 <details>
