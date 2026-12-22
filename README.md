@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) | Simon Willison · Dec 21 |
 | AI research | [AI-resistance of materials science: the ch\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364) | arXiv cs.AI · Dec 22 |
-| Systems | [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) | LWN.net · Dec 21 |
-| Architecture | [Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apach...](https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 22 |
-| Edge & cloud | [Amazon VPC now supports custom rule limits for individual security groups](https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/) | AWS What's New · Dec 21 |
+| Systems | [Zotero 11 released](https://lwn.net/Articles/1115788/) | LWN.net · Dec 22 |
+| Architecture | [Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds](https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 22 |
+| Edge & cloud | [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/) | Cloudflare Blog · Dec 22 |
 <!-- SIGNALS:END -->
 
 <details>
