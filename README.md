@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) | Simon Willison · Dec 21 |
-| AI research | [AI-resistance of materials science: the ch\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364) | arXiv cs.AI · Dec 22 |
-| Systems | [Zotero 11 released](https://lwn.net/Articles/1115788/) | LWN.net · Dec 22 |
-| Architecture | [Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds](https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 22 |
-| Edge & cloud | [Introducing Autonomous WAF: The attack is in the pattern](https://blog.cloudflare.com/autonomous-waf/) | Cloudflare Blog · Dec 22 |
+| AI practice | [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) | Simon Willison · Dec 23 |
+| AI research | [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591) | arXiv cs.AI · Dec 23 |
+| Systems | [Unpatched vulnerability affecting Forgejo instances](https://lwn.net/Articles/1115798/) | LWN.net · Dec 22 |
+| Architecture | [Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work](https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 23 |
+| Edge & cloud | [AWS Account Management now supports self-service account reopening](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/) | AWS What's New · Dec 23 |
 <!-- SIGNALS:END -->
 
 <details>
