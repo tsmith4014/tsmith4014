@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) | Simon Willison · Dec 23 |
 | AI research | [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591) | arXiv cs.AI · Dec 23 |
-| Systems | [Unpatched vulnerability affecting Forgejo instances](https://lwn.net/Articles/1115798/) | LWN.net · Dec 22 |
-| Architecture | [Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work](https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 23 |
-| Edge & cloud | [AWS Account Management now supports self-service account reopening](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/) | AWS What's New · Dec 23 |
+| Systems | [\[$\] LWN's 2026 retrospective](https://lwn.net/Articles/1113188/) | LWN.net · Dec 23 |
+| Architecture | [Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps](https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 23 |
+| Edge & cloud | [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation/) | Cloudflare Blog · Dec 23 |
 <!-- SIGNALS:END -->
 
 <details>
