@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) | Simon Willison · Dec 23 |
 | AI research | [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) | arXiv cs.AI · Dec 24 |
-| Systems | [\[$\] LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) | LWN.net · Dec 24 |
-| Architecture | [HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action](https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 24 |
-| Edge & cloud | [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/) | AWS What's New · Dec 23 |
+| Systems | [Rust version 1.101.0 released](https://lwn.net/Articles/1116414/) | LWN.net · Dec 24 |
+| Architecture | [OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio](https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 24 |
+| Edge & cloud | [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) | AWS What's New · Dec 24 |
 <!-- SIGNALS:END -->
 
 <details>
