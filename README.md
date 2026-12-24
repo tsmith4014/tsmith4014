@@ -124,11 +124,11 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) | Simon Willison · Dec 23 |
-| AI research | [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591) | arXiv cs.AI · Dec 23 |
-| Systems | [\[$\] LWN's 2026 retrospective](https://lwn.net/Articles/1113188/) | LWN.net · Dec 23 |
-| Architecture | [Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps](https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 23 |
-| Edge & cloud | [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation/) | Cloudflare Blog · Dec 23 |
+| AI practice | [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) | Simon Willison · Dec 23 |
+| AI research | [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) | arXiv cs.AI · Dec 24 |
+| Systems | [\[$\] LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) | LWN.net · Dec 24 |
+| Architecture | [HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action](https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 24 |
+| Edge & cloud | [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/) | AWS What's New · Dec 23 |
 <!-- SIGNALS:END -->
 
 <details>
