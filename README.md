@@ -124,9 +124,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) | Simon Willison · Dec 25 |
+| AI practice | [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) | Simon Willison · Dec 25 |
 | AI research | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) | arXiv cs.AI · Dec 25 |
-| Systems | [Rust version 1.101.0 released](https://lwn.net/Articles/1116414/) | LWN.net · Dec 24 |
+| Systems | [Ruby 4.1 released](https://lwn.net/Articles/1116502/) | LWN.net · Dec 25 |
 | Architecture | [Presentation: All Tech Debt is NOT Created Equal](https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 25 |
 | Edge & cloud | [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) | AWS What's New · Dec 24 |
 <!-- SIGNALS:END -->
