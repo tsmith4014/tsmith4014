@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) | Simon Willison · Dec 23 |
-| AI research | [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) | arXiv cs.AI · Dec 24 |
+| AI practice | [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) | Simon Willison · Dec 25 |
+| AI research | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) | arXiv cs.AI · Dec 25 |
 | Systems | [Rust version 1.101.0 released](https://lwn.net/Articles/1116414/) | LWN.net · Dec 24 |
-| Architecture | [OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio](https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 24 |
+| Architecture | [Presentation: All Tech Debt is NOT Created Equal](https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 25 |
 | Edge & cloud | [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) | AWS What's New · Dec 24 |
 <!-- SIGNALS:END -->
 
