@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) | Simon Willison · Dec 25 |
-| AI research | [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) | arXiv cs.AI · Dec 25 |
+| AI practice | [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) | Simon Willison · Dec 26 |
+| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [Ruby 4.1 released](https://lwn.net/Articles/1116502/) | LWN.net · Dec 25 |
-| Architecture | [Presentation: All Tech Debt is NOT Created Equal](https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 25 |
+| Architecture | [Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization](https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 26 |
 | Edge & cloud | [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) | AWS What's New · Dec 24 |
 <!-- SIGNALS:END -->
 
