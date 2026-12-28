@@ -127,7 +127,7 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 | AI practice | [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) | Simon Willison · Dec 27 |
 | AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
 | Systems | [Ruby 4.1 released](https://lwn.net/Articles/1116502/) | LWN.net · Dec 25 |
-| Architecture | [Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates](https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 27 |
+| Architecture | [Uber Automates Production Failover Testing to Strengthen Service Resilience](https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 28 |
 | Edge & cloud | [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) | AWS What's New · Dec 24 |
 <!-- SIGNALS:END -->
 
