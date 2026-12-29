@@ -125,9 +125,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 | Track | Fresh signal | Source |
 |---|---|---|
 | AI practice | [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) | Simon Willison · Dec 27 |
-| AI research | [Visit arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) | arXiv cs.AI |
+| AI research | [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482) | arXiv cs.AI · Dec 29 |
 | Systems | [A pause for man-pages maintenance](https://lwn.net/Articles/1116771/) | LWN.net · Dec 28 |
-| Architecture | [Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey](https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 28 |
+| Architecture | [Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search](https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 29 |
 | Edge & cloud | [AWS IoT Core now supports P-384 server certificates for custom domains](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/) | AWS What's New · Dec 28 |
 <!-- SIGNALS:END -->
 
