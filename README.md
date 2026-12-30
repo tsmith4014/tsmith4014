@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) | Simon Willison · Dec 30 |
+| AI practice | [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) | Simon Willison · Dec 30 |
 | AI research | [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a...](https://arxiv.org/abs/2612.45468) | arXiv cs.AI · Dec 30 |
-| Systems | [\[$\] In-place memory conversion for confidential VMs](https://lwn.net/Articles/1113887/) | LWN.net · Dec 29 |
-| Architecture | [Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races](https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 30 |
+| Systems | [\[$\] Paperless-ngx: a document-management system](https://lwn.net/Articles/1107829/) | LWN.net · Dec 30 |
+| Architecture | [Uber Migrates its Huge Data Lake to the Cloud Without Halting Production](https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 30 |
 | Edge & cloud | [Amazon EC2 supports Organizations and OUs in Allowed AMIs](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/) | AWS What's New · Dec 29 |
 <!-- SIGNALS:END -->
 
