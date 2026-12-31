@@ -126,9 +126,9 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 |---|---|---|
 | AI practice | [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) | Simon Willison · Dec 30 |
 | AI research | [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202) | arXiv cs.AI · Dec 31 |
-| Systems | [\[$\] Paperless-ngx: a document-management system](https://lwn.net/Articles/1107829/) | LWN.net · Dec 30 |
-| Architecture | [TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops](https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 31 |
-| Edge & cloud | [Amazon EC2 supports Organizations and OUs in Allowed AMIs](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/) | AWS What's New · Dec 29 |
+| Systems | [Niri 26.12 released](https://lwn.net/Articles/1117144/) | LWN.net · Dec 31 |
+| Architecture | [DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics](https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Dec 31 |
+| Edge & cloud | [Amazon Connect Customer now supports proficiency levels from 0 to 10](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/) | AWS What's New · Dec 31 |
 <!-- SIGNALS:END -->
 
 <details>
