@@ -124,10 +124,10 @@ This reel refreshes twice daily through [GitHub Actions](https://github.com/tsmi
 <!-- SIGNALS:START -->
 | Track | Fresh signal | Source |
 |---|---|---|
-| AI practice | [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) | Simon Willison · Jan 1 |
-| AI research | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) | arXiv cs.AI · Jan 1 |
+| AI practice | [No more trivial problems](https://simonwillison.net/2027/Jan/2/trivial/) | Simon Willison · Jan 2 |
+| AI research | [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) | arXiv cs.AI · Jan 2 |
 | Systems | [Security updates for Friday](https://lwn.net/Articles/1117214/) | LWN.net · Jan 1 |
-| Architecture | [LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills](https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Jan 1 |
+| Architecture | [Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program](https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) | InfoQ · Jan 2 |
 | Edge & cloud | [Amazon Connect Customer now supports proficiency levels from 0 to 10](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/) | AWS What's New · Dec 31 |
 <!-- SIGNALS:END -->
 
